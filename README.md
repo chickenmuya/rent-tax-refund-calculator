@@ -59,7 +59,6 @@ python3 -m http.server 8000
 
 - `index.html` — 계산기 전체 (HTML + CSS + JavaScript)
 - `og-image.png` — 공유 미리보기 이미지 (1200×630)
-- `preview-desktop.png`, `preview-mobile.png` — 화면 미리보기
 - `robots.txt`, `sitemap.xml` — 검색엔진 안내
 
 ## 라이선스
